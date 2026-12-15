@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b10">
+  <title>فیصل | وب‌سایت شخصی و معرفی</title>
+  <meta name="description" content="وب‌سایت رسمی و شخصی فیصل؛ معرفی، علاقه‌مندی‌ها، یادگیری، فناوری، طبیعت و طراحی سه‌بعدی.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_AF">
+  <meta property="og:title" content="فیصل | وب‌سایت شخصی">
+  <meta property="og:description" content="با فیصل آشنا شوید؛ علاقه‌مند به یادگیری، علم، طبیعت و فناوری.">
+  <meta property="og:image" content="assets/faisal-profile.webp">
+  <meta property="og:image:alt" content="تصویر پرتره فیصل در فضای باز هنگام غروب">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="فیصل | وب‌سایت شخصی">
+  <meta name="twitter:description" content="معرفی شخصی، علاقه‌مندی‌ها و مسیر یادگیری فیصل.">
+  <meta name="twitter:image" content="assets/faisal-profile.webp">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+    :root{--bg:#090b10;--panel:#11151e;--text:#f4f2ed;--muted:#a5a8b2;--gold:#d9b879;--line:rgba(255,255,255,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,90%);margin:auto}
+    .nav{position:fixed;z-index:10;inset:0 0 auto;background:rgba(9,11,16,.76);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:.5px}.brand span{color:var(--gold)}
+    .links{display:flex;gap:28px;color:#d3d4d8;font-size:14px}.links a:hover{color:var(--gold)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 12px;font:inherit}
+    .hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:130px 0 80px;background:radial-gradient(ellipse at 20% 35%,rgba(92,111,132,.22),transparent 42%),linear-gradient(120deg,#0b0e15 0%,#101722 55%,#090b10 100%)}
+    .hero:before{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(217,184,121,.18);border-radius:50%;left:-170px;top:18%;box-shadow:0 0 0 45px rgba(217,184,121,.025),0 0 0 95px rgba(217,184,121,.018)}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:60px;position:relative}
+    .eyebrow{color:var(--gold);font-size:13px;letter-spacing:2px}.hero h1{font-size:clamp(42px,7vw,78px);line-height:1.25;margin:18px 0;font-weight:800}.hero h1 em{font-style:normal;color:var(--gold)}
+    .lead{max-width:590px;color:#c0c3cc;font-size:17px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 24px;border-radius:8px;border:1px solid var(--gold);font-weight:600;transition:.25s}
+    .btn.primary{background:var(--gold);color:#17130d}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px #0005}.btn.ghost{color:var(--text);border-color:var(--line)}
+    .portrait{height:490px;max-width:380px;margin:auto;width:100%;border-radius:190px 190px 18px 18px;border:1px solid rgba(217,184,121,.4);background:linear-gradient(155deg,rgba(217,184,121,.2),transparent 45%),linear-gradient(35deg,#171d27,#283342 55%,#11151e);display:flex;align-items:end;justify-content:center;overflow:hidden;position:relative}
+    .portrait:before{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.12);border-radius:180px 180px 12px 12px}
+    .portrait img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block;position:relative;z-index:1}.portrait:before{z-index:2;pointer-events:none}
+    section{padding:105px 0}.section-head{margin-bottom:42px}.section-head small{color:var(--gold);letter-spacing:2px}.section-head h2{font-size:clamp(30px,4vw,44px);margin:8px 0}.section-head p{color:var(--muted);max-width:650px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-card{background:linear-gradient(145deg,#151b25,#0f1219);border:1px solid var(--line);padding:32px;border-radius:16px}
+    .about-card p{color:#c3c5cc}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.fact{padding:16px;border:1px solid var(--line);border-radius:10px}.fact strong{display:block;color:var(--gold);font-size:22px}.fact span{font-size:13px;color:var(--muted)}
+    .interests{background:#0d1118}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:27px;background:var(--panel);border:1px solid var(--line);border-radius:14px;transition:.25s}.card:hover{transform:translateY(-6px);border-color:rgba(217,184,121,.55)}.icon{font-size:28px}.card h3{margin:12px 0 5px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .quote{padding:75px 0;text-align:center;background:linear-gradient(100deg,#141a24,#10141c)}.quote p{font-size:clamp(22px,3vw,34px);max-width:850px;margin:0 auto 15px;font-weight:500}.quote span{color:var(--gold);font-size:13px}
+    .contact-box{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:38px;background:linear-gradient(120deg,#1a202b,#10141c);border:1px solid var(--line);border-radius:16px}.contact-box p{color:var(--muted);margin:5px 0 0}
+    footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero-grid{gap:45px}.portrait{height:360px;max-width:300px}.portrait img{object-position:center 38%}.cards{grid-template-columns:1fr 1fr}.links{display:none;position:absolute;top:76px;right:0;left:0;background:#0d1118;padding:20px 5%;flex-direction:column;gap:12px;border-bottom:1px solid var(--line)}.links.show{display:flex}.menu{display:block}}
+    @media(max-width:520px){section{padding:75px 0}.cards{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column}.hero h1{font-size:43px}.lead{font-size:15px}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "فیصل",
+    "description": "وب‌سایت شخصی فیصل؛ معرفی، علاقه‌مندی‌ها و مسیر یادگیری.",
+    "image": "assets/faisal-profile.webp"
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">F<span>.</span></a>
+      <nav class="links" id="navLinks">
+        <a href="#home">خانه</a><a href="#about">درباره من</a><a href="#interests">علاقه‌مندی‌ها</a><a href="#contact">ارتباط</a>
+      </nav>
+      <button class="menu" id="menuBtn" aria-label="باز کردن منو">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">وب‌سایت شخصی • خوش آمدید</div>
+          <h1>سلام، من <em>فیصل</em> هستم.</h1>
+          <p class="lead">به دنیای من خوش آمدید؛ جایی برای یادگیری، خلاقیت و کشف ایده‌های تازه. باور دارم هر روز فرصتی است برای دیدن جهان از زاویه‌ای عمیق‌تر.</p>
+          <div class="actions"><a class="btn primary" href="#about">بیشتر درباره من</a><a class="btn ghost" href="#contact">ارتباط با من</a></div>
+        </div>
+        <div class="portrait"><img src="assets/faisal-profile.webp" alt="عکس شخصی فیصل در تراس مرمری، با پس‌زمینه شهر و نور غروب" loading="eager" fetchpriority="high"></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="section-head">
+          <small>ABOUT ME / درباره من</small>
+          <h2>کنجکاوی، آغاز هر کشف است.</h2>
+          <p>من به یادگیری موضوعات گوناگون علاقه دارم؛ از علم و طبیعت گرفته تا فناوری و هنر دیجیتال. برایم مهم است که فقط پاسخ‌ها را ندانم، بلکه دلیل و حقیقت پشت آن‌ها را نیز جست‌وجو کنم.</p>
+        </div>
+        <div class="about-card">
+          <h3>نگاه من به زندگی</h3>
+          <p>زندگی را مسیری برای رشد، شناخت و ساختن می‌دانم. تلاش می‌کنم با ذهنی پرسشگر، نگاهی منصفانه و احترام به جهان پیرامونم پیش بروم.</p>
+          <div class="facts">
+            <div class="fact"><strong>یادگیری</strong><span>همیشه در مسیر رشد</span></div>
+            <div class="fact"><strong>خلاقیت</strong><span>تبدیل ایده به اثر</span></div>
+            <div class="fact"><strong>پرسشگری</strong><span>جست‌وجوی دلیل‌ها</span></div>
+            <div class="fact"><strong>آینده</strong><span>ساختن فرصت‌های تازه</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="interests" id="interests">
+      <div class="container">
+        <div class="section-head"><small>WHAT I LOVE / علاقه‌مندی‌ها</small><h2>چیزهایی که به من الهام می‌دهند</h2><p>هر علاقه دریچه‌ای تازه به سوی تجربه و یادگیری باز می‌کند.</p></div>
+        <div class="cards">
+          <article class="card"><div class="icon">🌿</div><h3>طبیعت و گیاه‌شناسی</h3><p>شناخت شگفتی‌های طبیعت و نظم جهان زنده.</p></article>
+          <article class="card"><div class="icon">💻</div><h3>برنامه‌نویسی و فناوری</h3><p>یادگیری ابزارهای دیجیتال و ساختن چیزهای کاربردی.</p></article>
+          <article class="card"><div class="icon">🎬</div><h3>هنر و سینما</h3><p>داستان‌ها، جهان‌های خیالی و تصویرسازی سینمایی.</p></article>
+          <article class="card"><div class="icon">🧊</div><h3>طراحی سه‌بعدی</h3><p>تبدیل تصورهای ذهنی به فضاها و مدل‌های سه‌بعدی.</p></article>
+          <article class="card"><div class="icon">📚</div><h3>مطالعه و اندیشه</h3><p>پرسیدن، بررسی کردن و رسیدن به درک عمیق‌تر.</p></article>
+          <article class="card"><div class="icon">⚽</div><h3>ورزش و فوتبال</h3><p>هیجان رقابت، کار گروهی و انرژی حرکت.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <div class="quote"><div class="container"><p>«هرچه بیشتر می‌آموزم، بیشتر درمی‌یابم که هنوز چه چیزهای بسیاری برای کشف کردن وجود دارد.»</p><span>نگاهی به مسیر یادگیری</span></div></div>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div><div class="eyebrow">LET'S CONNECT</div><h2 style="margin:8px 0 0">بیایید در ارتباط باشیم.</h2><p>این بخش را می‌توان با ایمیل و شبکه‌های اجتماعی واقعی تکمیل کرد.</p></div>
+          <a class="btn primary" href="mailto:hello@example.com">ارسال ایمیل</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> فیصل — تمامی حقوق محفوظ است.</span><span>ساخته‌شده با علاقه به یادگیری و خلاقیت</span></div></footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>navLinks.classList.toggle('show'));
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('show')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
